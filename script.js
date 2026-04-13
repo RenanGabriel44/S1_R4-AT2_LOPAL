@@ -1,15 +1,16 @@
-let num1 = Number(prompt("Informe o número desejado:")); // Variável que representa o número dado pelo cliente
+let val1 = Number(prompt("Informe o valor de sua compra:"));
 
-let resul = num1 % 2 // Variável resultante da conta para descobrir se o número é ímpar ou par
+let per = val1 * 0.02;
+let desc = val1 - per;
 
-if (isNaN(resul)) { // if com a mensagem de erro
-    alert("Digite um número, por favor.")
+if(isNaN(val1)){
+    alert("Tente informar o valor somente com números.")
 }
 else {
-    if (resul == 0) { // if com a verificação de ímpar ou par
-        alert("O seu número é par!") // mensagem de par
-    }
-    else {
-        alert("O seu número é ímpar!") // mensagem de ímpar
-    }
+if(val1 >= 150){
+alert(`O seu desconto foi de ${per} reais, e o valor final de sua compra foi de ${desc} reais.`);
+}
+else {
+    alert(`O seu cashback foi de ${per} reais, e o valor final de sua compra foi de ${val1} reais.`);
+}
 }
