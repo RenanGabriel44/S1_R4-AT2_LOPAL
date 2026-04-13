@@ -10,19 +10,5 @@
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
-        <body>
-            <declare name="num1, resul" type="Integer" array="False" size=""/>
-            <output expression="&quot;Informe o n&#250;mero desejado:&quot;" newline="True"/>
-            <input variable="num1"/>
-            <assign variable="resul" expression="num1 % 2"/>
-            <if expression="resul = 0">
-                <then>
-                    <output expression="&quot;O n&#250;mero &quot; &amp; num1 &amp; &quot; &#233; par!&quot;" newline="True"/>
-                </then>
-                <else>
-                    <output expression="&quot;O n&#250;mero &quot; &amp;num1&amp; &quot; &#233; &#237;mpar!&quot;" newline="True"/>
-                </else>
-            </if>
-        </body>
     </function>
 </flowgorithm>
