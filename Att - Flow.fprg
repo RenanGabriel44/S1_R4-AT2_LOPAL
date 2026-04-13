@@ -4,25 +4,23 @@
         <attribute name="name" value="Att1 - ImPar"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 09:46:24 "/>
+        <attribute name="saved" value="2026-04-13 10:09:28 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMDg6MTY6MzIgIjsyMzM1"/>
         <attribute name="edited" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMDk6NDY6MDYgIjsyO0kxSFNBO0VDRlA1MTIxMjYyODQzOzIwMjYtMDQtMTM7IjA5OjA2OjQ3ICI7QXR0MiAtIERlc0Nhc2guZnByZzs2NTA4"/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMDk6NDY6MjQgIjsyOzI0NDk="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMTA6MDk6MjggIjs0OzI0NDY="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="val1, cash, desc, per" type="Real" array="False" size=""/>
-            <output expression="&quot;Informe o valor de sua compra:&quot;" newline="True"/>
-            <input variable="val1"/>
-            <assign variable="per" expression="val1 * 0.02"/>
-            <if expression="val1 &gt;= 150">
+            <declare name="alt" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe sua altura em metros:&quot;" newline="True"/>
+            <input variable="alt"/>
+            <if expression="alt &gt;= 1.40">
                 <then>
-                    <assign variable="desc" expression="val1 - (val1 * 0.02)"/>
-                    <output expression="&quot;O seu desconto foi de &quot;&amp;per&amp;&quot; reais e o valor final de sua compra foi de &quot;&amp;desc&amp;&quot; reais.&quot;" newline="True"/>
+                    <output expression="&quot;Pode entrar no brinquedo.&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;O seu cashback foi de &quot;&amp;per&amp;&quot; reias, e o valor final de sua compra foi de &quot;&amp;val1&amp;&quot; reais.&quot;" newline="True"/>
+                    <output expression="&quot;Altura insuficiente.&quot;" newline="True"/>
                 </else>
             </if>
         </body>
