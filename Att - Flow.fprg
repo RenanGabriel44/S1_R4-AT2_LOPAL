@@ -4,23 +4,25 @@
         <attribute name="name" value="Att1 - ImPar"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 10:09:28 "/>
+        <attribute name="saved" value="2026-04-13 10:29:00 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMDg6MTY6MzIgIjsyMzM1"/>
         <attribute name="edited" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMDk6NDY6MDYgIjsyO0kxSFNBO0VDRlA1MTIxMjYyODQzOzIwMjYtMDQtMTM7IjA5OjA2OjQ3ICI7QXR0MiAtIERlc0Nhc2guZnByZzs2NTA4"/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMTA6MDk6MjggIjs0OzI0NDY="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMjEyNjI4NDM7MjAyNi0wNC0xMzsiMTA6Mjk6MDAgIjs1OzI0Mzk="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="alt" type="Real" array="False" size=""/>
-            <output expression="&quot;Informe sua altura em metros:&quot;" newline="True"/>
-            <input variable="alt"/>
-            <if expression="alt &gt;= 1.40">
+            <declare name="sen1, sen2" type="String" array="False" size=""/>
+            <output expression="&quot;Informe sua senha:&quot;" newline="True"/>
+            <input variable="sen1"/>
+            <output expression="&quot;Confirme sua senha:&quot;" newline="True"/>
+            <input variable="sen2"/>
+            <if expression="sen1 = sen2">
                 <then>
-                    <output expression="&quot;Pode entrar no brinquedo.&quot;" newline="True"/>
+                    <output expression="&quot;Acesso permitido.&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;Altura insuficiente.&quot;" newline="True"/>
+                    <output expression="&quot;Senha incorreta.&quot;" newline="True"/>
                 </else>
             </if>
         </body>
